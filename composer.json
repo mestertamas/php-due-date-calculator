@@ -13,8 +13,7 @@
     "autoload": {
         "psr-4": {"mestert\\DueDate\\": "src/"}
     },
-    "require": {},
     "require-dev": {
-        "phpunit/phpunit": "^8.5"
+        "phpunit/phpunit": "^10.4.2"
     }
 }
